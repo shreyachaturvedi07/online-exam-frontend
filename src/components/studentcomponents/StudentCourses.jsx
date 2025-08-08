@@ -72,7 +72,7 @@ const StudentCourses = () => {
   return (
     <>
       <Studentnavbar/>    
-      <h3 style={{color:"#28a745", textAlign:"center",fontSize:"2vw",padding:'0px',marginTop:'2vw',fontWeight:"600"}}>All Courses</h3>
+      <h3 style={{color:"var(--color-primary)", textAlign:"center",fontSize:"2vw",padding:'0px',marginTop:'2vw',fontWeight:"600"}}>All Courses</h3>
       {datacourse?(<>{datacourse.map((element) => (<>
       <StudentCourseCard key={element.Course_id} {...element} student={data[0].Student_id}/>
       </>))}</>):(<></>)}

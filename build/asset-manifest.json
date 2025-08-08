@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.dfce5cc6.css",
+    "main.js": "/static/js/main.b79d3263.js",
+    "static/media/E-removebg-preview.png": "/static/media/E-removebg-preview.f62b0afa7b585be29630.png",
+    "index.html": "/index.html",
+    "main.dfce5cc6.css.map": "/static/css/main.dfce5cc6.css.map",
+    "main.b79d3263.js.map": "/static/js/main.b79d3263.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.dfce5cc6.css",
+    "static/js/main.b79d3263.js"
+  ]
+}

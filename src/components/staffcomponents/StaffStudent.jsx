@@ -63,7 +63,7 @@ let enable=(key)=>{
     <Staffnavbar/>
     <div style={{marginTop:"3vw",display:"grid",width:"95%",marginLeft:"auto",marginRight:"auto",
     position:"relative",gridTemplateColumns:"repeat(3, 1fr)"}} >
-        {data.map((ele) => (<>{(ele.isActive)?(<div id="card" style={{width:"90%", padding:"1vw", border:"1px solid #28a745", marginLeft:"auto", 
+        {data.map((ele) => (<>{(ele.isActive)?(<div id="card" style={{width:"90%", padding:"1vw", border:"1px solid var(--color-primary)", marginLeft:"auto", 
         marginRight:"auto",marginBottom:"1.5vw"}} key={ele.Student_id}>
 
         <p className='profile-info'><b>Name :</b> {ele.Name}</p>

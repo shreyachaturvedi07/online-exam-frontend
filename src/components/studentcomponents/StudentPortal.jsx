@@ -44,7 +44,7 @@ let logout=()=>{
         <Studentnavbar/>
       {data.map((el) => (<>
        <div className='profile-wrapper' key={el.Student_id}>
-       <h3 style={{color:"#28a745", textAlign:"center",fontSize:"2vw",padding:'0px',margin:'0px',fontWeight:"500"}}>Profile</h3>
+       <h3 style={{color:"var(--color-primary)", textAlign:"center",fontSize:"2vw",padding:'0px',margin:'0px',fontWeight:"500"}}>Profile</h3>
           <div className='profile-main'>
           <div className="profile">
           <p className='profile-label'>Name</p>

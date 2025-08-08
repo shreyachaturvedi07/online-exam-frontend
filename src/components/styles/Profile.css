@@ -3,7 +3,7 @@
     margin-left: auto;
     margin-right: auto;
     margin-top: 4vw;
-    border:1px solid #28a745;
+    border:1px solid var(--color-primary);
     padding:1.5vw;
     border-radius: 2.5px;
     background-color: white;
@@ -16,7 +16,7 @@
     margin-bottom: 1vw;
     padding: 0px;
     font-size: 1.5vw;
-    color:#28a745;
+    color: var(--color-primary);
     /* text-align: center; */
     font-weight: 550;
  }
@@ -59,15 +59,15 @@
     width: 7vw;
     height: 1.8vw;
     background-color: white;
-    color:#28a745;
-    border:1px solid #28a745;
+    color: var(--color-primary);
+    border:1px solid var(--color-primary);
     border-radius: 2.5px;
     font-size: 1vw;
     margin-left: 1vw;
     margin-right: 0px;
 }
 .profile-button:hover{
-    background-color: #28a745;
+    background-color: var(--color-primary);
     color: white;
     font-weight: 600;
     cursor: pointer;

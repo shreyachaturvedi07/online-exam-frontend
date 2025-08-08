@@ -71,7 +71,7 @@ const StudentLogin = () => {
     <>
     <Studentnavbar/>
     <div className='form-wrapper'>
-    <h3 style={{color:"#28a745", textAlign:"center",fontSize:"2.5vw",padding:'0px',margin:'0px',fontWeight:"500"}}>Login form</h3>
+    <h3 style={{color:"var(--color-primary)", textAlign:"center",fontSize:"2.5vw",padding:'0px',margin:'0px',fontWeight:"500"}}>Login form</h3>
          <p className='form-label'>Email</p>
          {/* <p id="aa" className='alertfield'>{alert}</p> */}
          <input id="email" className="form-input" type='text' value={email} 

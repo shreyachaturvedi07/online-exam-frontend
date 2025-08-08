@@ -41,7 +41,7 @@ const AddCourse = () => {
   <>
     <Staffnavbar/>
     <div className='form-wrapper'>
-    <h3 style={{color:"#28a745", textAlign:"center",fontSize:"2vw",padding:'0px',margin:'0px',fontWeight:"500"}}>Add Course</h3>
+    <h3 style={{color:"var(--color-primary)", textAlign:"center",fontSize:"2vw",padding:'0px',margin:'0px',fontWeight:"500"}}>Add Course</h3>
          <p className='form-label'>Course Name</p>
          <input className='course-form-input' type='text' value={email} onChange={(event=>setEmail(event.target.value))}/>
          <p className='form-label'>Description</p>

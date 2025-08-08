@@ -7,7 +7,7 @@
     max-height: 40px !important;
     z-index:1;
     background-color: #fff;
-    color:#28a745;
+    color: var(--color-primary);
     box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
 }
 .staffnav-menu{
@@ -45,11 +45,11 @@ font-weight: 500;
 }
 .menulinks:hover{
     cursor: pointer;
-    color:#28a745;
+    color: var(--color-primary);
     transition: all .5s ease-in-out 0s;
 }
 .menulinks-active{
-    color:#28a745;
+    color: var(--color-primary);
     text-decoration: none;
     font-weight: 500;
     transition: all .5s ease-in-out 0s;
