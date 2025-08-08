@@ -15,7 +15,7 @@ const style = {
   transform: 'translate(-50%)',
   width:'maxContent',
   bgcolor: 'background.paper',
-  border: '1px solid #28a745;',
+  border: '1px solid var(--color-primary);',
   boxShadow: 24,
   textAlign:'center',
   p: 4,
@@ -74,7 +74,7 @@ export default function Addquestion({Test_id, name}) {
         aria-describedby="modal-modal-description"
       >
         <Box sx={style}>
-         <h3 style={{color:"#28a745",fontSize:"2vw",fontWeight:"400",textAlign:"center"}}>Add Question for {name}</h3>
+         <h3 style={{color:"var(--color-primary)",fontSize:"2vw",fontWeight:"400",textAlign:"center"}}>Add Question for {name}</h3>
          <p className='form-label'>Question</p>
          <textarea rows = "3" className='course-form-textfield' placeholder="500 characters maximum...." type='text'
          value={question} onChange={(e)=>setQuestion(e.target.value)}
